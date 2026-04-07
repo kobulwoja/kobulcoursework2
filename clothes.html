@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>Point</title>
+  <style>
+    /* Reset default margin/padding */
+    * {
+      margin: 20px;
+      padding: 0;
+      box-sizing: content-box;
+      font-family: "Poppins", sans-serif;
+
+    }
+
+
+    nav{
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 20px 8%;
+  display: flex; 
+  align-items: center;
+  justify-content: space-around;
+  z-index: 1;
+
+}
+
+
+
+    .h1{
+      font-size: 90px;
+    }
+
+    body {
+      background-color: wheat;
+      color: #222;
+      
+    }
+
+    header {
+      margin-inline-start: auto;
+      height: 330px;
+      width: 100vw;
+      font-size: 30px;
+      background: black;
+      color: #fff;
+      padding: 2px 2px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top:0;
+      z-index: 5;
+      max-width: 1fr 1fr 1fr;
+    }
+
+    
+    nav{
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0px;
+  padding: 20px 8%;
+  display: flex; 
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1;
+
+}
+
+
+nav.logo{
+
+  width: 80px;
+  height: 50px;
+}
+
+nav ul li{
+  list-style: none;
+  display: inline-block;
+  margin-left: 10px;
+
+}
+
+
+nav ul li a{
+  text-decoration: none;
+  color: white;
+  font-size: 50px;
+}
+
+
+.logo{
+  border-radius: 50%;
+}
+
+
+    .hero {
+
+      height: 700px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-align: center;
+      padding-bottom: 200px;
+    }
+
+    .hero h2 {
+      font-size: 50px;
+      letter-spacing: 2px;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .hero p {
+      margin: 20px;
+      font-size: 30px;
+    }
+
+    .hero button {
+      background: #ff6a00;
+      border: blue;
+      padding: 10px;
+      border-radius: 25px;
+      color: #fff;
+      font-size: 20px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .hero button:hover {
+      background: green;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      column-gap: 50px;
+      row-gap: 50px;
+      margin-right: 60px;
+      margin-left: 60px;
+      max-width: 1fr 1fr 1fr 1fr;
+      padding-bottom: 600px;
+      
+    }
+
+    .card {
+    
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+       border-color: black;
+      border-width: 20px;
+    
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 450px;
+      object-fit: fit;
+     
+    }
+
+    .card-content {
+      padding: 10px;
+      width: 300px;
+    }
+
+    .card-content h3 {
+      font-size: 25px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      color: hsl(25, 100%, 50%);
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    .card-content button {
+      background: orangered;
+      border: none;
+      padding:10px 10px;
+      border-radius: 20px;
+      color: #fff;
+      cursor: pointer;
+      margin-top: 0.8rem;
+      transition: background 0.3s ease;
+    }
+
+    .card-content button:hover {
+      background: orange;
+    }
+
+    footer {
+      background: black;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      position: sticky;
+    
+            
+    }
+
+    footer p {
+      height: 90PX;
+      font-size: 50PX;
+      letter-spacing: 1px;
+      
+    }
+
+
+
+
+    .top{
+      width: 100mw;
+      display: flex;
+      color: #ff6a00;
+      align-items: center;
+
+    }
+
+
+
+
+
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 2.2rem;
+      }
+      nav a {
+        margin: 8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+  <section class="hero">
+
+
+     <div style="margin-bottom: 70px;">
+     
+    
+    <nav style="display: inline-block; align-items: center; background-color: #ff6a00;">
+      <img src="pics/Player one logo.png"  class="logo" style="width: 300px; height: 300px; margin-bottom: 70px;">
+
+     
+
+      <ul>
+        <li><a href="index.html"> Home</a></li>
+        <li><a href="shoes.html"> Shoes</a></li>
+        <li><a href="clothes.html"> Clothes</a></li>
+        <li><a href="gallery.html"> Gallery</a></li>
+        <li><a href="about.html"> About</a></li>
+        <li><a href="contact.html"> Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+
+
+
+
+    <h2>Step Into Your Style</h2>
+    <p>Trendy sneakers that speak your vibe.</p>
+    <button>Shop Now</button>
+  </section>
+
+  <section  class="products">
+    <div class="card">
+      <img src="pics/Brasil black shirt.jpg" alt="Brasil shirt">
+      <div class="card-content">
+        <h3>Brasil (Away)</h3>
+        <p class="price">shs 60,000</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="pics/Brasil shirt home.jpg" alt="Adidas Ultraboost">
+      <div class="card-content">
+        <h3>Brasil (home)</h3>
+        <p class="price">shs 60,000</p>
+        <button>Add to Cart</button> 
+        <button> +1</button>
+        <button>+3</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="pics/man city black.jpg" alt="Puma Runner">
+      <div class="card-content">
+        <h3>Manchester City (Away) </h3>
+        <p class="price">shs 100,000</p>
+        <button>Add to Cart</button>
+        <button> +1</button>
+        <button>+3</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="pics/Miami shirt.jpg" alt="Vans Classic">
+      <div class="card-content">
+        <h3>Inter Miami (home)</h3>
+        <p class="price">shs 10,000</p>
+        <button>Add to Cart</button>
+        <button> +1</button>
+        <button>+3</button>
+      </div>
+    </div>
+
+
+    <div class="card">
+      <img src="pics/portugal home.jpg" alt="Nike phantom gx">
+      <div class="card-content">
+        <h3>Portugal (home)</h3>
+        <p class="price">shs 170,000</p>
+        <button>Add to Cart</button>
+        <button> +1</button>
+        <button>+3</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="pics/real away black.jpg" alt="Adidas Ultraboost">
+      <div class="card-content">
+        <h3>Real Madrid (Away)</h3>
+        <p class="price">shs 90,000</p>
+        <button>Add to Cart</button>
+        <button> +1</button>
+        <button>+3</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="pics/real home.jpg" alt="Puma Runner">
+      <div class="card-content">
+        <h3>Real Mardid (Home)</h3>
+        <p class="price">shs 60,000</p>
+        <button>Add to Cart</button>
+        <button> +1</button>
+        <button>+3</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="pics/Santos shirt.jpg" alt="Vans Classic">
+      <div class="card-content">
+        <h3>Santos (Home)</h3>
+        <p class="price">shs 15,000</p>
+        <button>Add to Cart</button>
+        <button> +1</button>
+        <button>+3</button>
+      </div>
+    </div>
+
+
+  </section>
+
+  <footer>
+    <p> Dress stylish on the pitch.</p>
+  </footer>
+</body>
+</html>

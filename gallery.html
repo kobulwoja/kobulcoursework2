@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: white;
+      color: #333;
+    }
+
+    header {
+      
+      height: 250px;
+      font-size: 30px;
+      background: black;
+      color: white;
+      padding: 2px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top:0;
+      z-index: 5;
+      max-width: 0fr 2fr 3fr;
+    }
+
+    header h1 {
+      font-size: 30px;
+      letter-spacing: 1px;
+    }
+
+    
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 20px 20px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    
+    
+    }
+
+
+    nav a {
+      color: #ff9800;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #ff6a00;
+    }
+
+
+    .subtitle {
+      text-align: center;
+      color: green;
+      margin: 300px 100px ;
+      font-size: 50px;
+    }
+
+    .food-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr  ;
+      row-gap: 50px;
+      column-gap: 50px;
+      margin-left: 50px;
+      margin-right: 50px;
+    
+    }
+
+    .food-item {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .food-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+
+    .food-item img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      min-height: 200px;
+    }
+
+    .food-info {
+      padding: 10px;
+      text-align: left;
+    }
+
+    .food-info h3 {
+      margin-bottom: 10px;
+      font-size: 27px;
+      color: black;
+    }
+
+    .food-info p {
+      color: #333;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      color: red;
+      font-weight: bold;
+      font-size: 25px;
+      margin-bottom: 5px;
+      align-items: centre;
+    }
+
+    .food-info button {
+      background: #ff6b35;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: background 0.3s ease;
+    }
+
+    .food-info button:hover {
+      background: #e45a2a;
+    }
+
+    footer {
+      background: black;
+      color: #fff;
+      text-align: center;
+      padding: 50px;
+      margin-top: 750px;
+      font-size: 70px;
+      letter-spacing: 2px;
+      
+    }
+
+
+.logo{
+  border-radius: 50%;
+}
+
+
+nav ul li{
+  list-style: none;
+  display: inline-block;
+  margin-left: 40px;
+
+}
+
+
+nav ul li a{
+  text-decoration: none;
+  color: white;
+  font-size: 50px;
+}
+
+
+
+
+    @media (max-width: 992px) {
+      .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .food-grid {
+        grid-template-columns: (2,1fr);
+      }
+    }
+
+    
+  </style>
+</head>
+
+
+<body>
+
+   <div style="margin-bottom: 70px; align-items: center;">
+     
+    
+    <nav style="display: inline-block; align-items: center; background-color: #ff6a00;">
+      <img src="pics/Player one logo.png"  class="logo" style="width: 300px; height: 300px; margin-bottom: 70px;">
+
+     
+
+      <ul>
+        <li><a href="index.html"> Home</a></li>
+        <li><a href="shoes.html"> Shoes</a></li>
+        <li><a href="clothes.html"> Clothes</a></li>
+        <li><a href="gallery.html"> Gallery</a></li>
+        <li><a href="about.html"> About</a></li>
+        <li><a href="contact.html"> Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+
+
+  
+  <p class="subtitle">Get a hint from the LEGENGS.</p>
+
+
+
+<div class="login-container">
+  <h2>Login</h2>
+  
+  <form onsubmit="return loginUser()">
+    <input type="text" id="username" placeholder="Username" required>
+    <input type="password" id="password" placeholder="Password" required>
+    
+    <button type="submit">Login</button>
+  </form>
+
+  <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+
+  <div class="food-grid">
+    <!-- Row 1 -->
+    <div class="food-item">
+      <img src="pics/cr7.webp" alt="ronaldo pic">
+    </div>
+
+    <div class="food-item">
+      <div class="food-info">
+        <h3>Cristiano Ronaldo </h3>
+        <p style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">There is no harm in dreaming of becoming the world's best player. It is all about trying to be the best. I will keep working hard to achieve it but it is within my capabilities. Maybe they hate me because I'm too good!.</p>
+      </div>
+    </div>
+
+    <div class="food-item">
+      <div class="food-info">
+        <h3>Lionel Andreas Messi </h3>
+        <p style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">"You have to fight to reach your dream. You have to sacrifice and work hard for it".</p>
+<p>"I start early, and I stay late, day after day after day".</p>
+<p>"I always want more. Whether it's a goal, or winning a game, I'm never satisfied".</p>
+<p>"Allow yourselves to dream and then chase after those dreams. That will always require effort and sacrifice, but be persistent!".</p>
+<p>"I’m never satisfied. I always want more".</p>
+
+
+      </div>
+    </div>
+
+    
+    <!-- Row 3 -->
+    <div class="food-item">
+      <img src="pics/messi.webp" alt="Tacos">
+    </div>
+
+
+
+    <div class="food-item">
+      <img src="pics/dembele.jpg" alt="Steak">
+    </div>
+
+
+    <div class="food-item">
+      <div class="food-info">
+        <h3>Ousmane Dembele</h3>
+        <p style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Ousmane Dembélé won the Ballon d'Or for leading Paris Saint-Germain to their first Champions League title on Monday.</p>
+        <p style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Dembélé succeeded Manchester City midfielder Rodri to become the sixth Frenchman to win it</p>
+      </div>
+    </div>
+
+     <!-- Add more rows (4 and 5) similarly as needed -->
+  </div>
+
+  <footer >
+ Play it.Love it
+  </footer>
+
+</body>
+</html>

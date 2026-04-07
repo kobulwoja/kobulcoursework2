@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Soccer Store</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #020617;
+      color: #fff;
+    }
+
+    /* HERO */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a') center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      background: rgba(0,0,0,0.6);
+      padding: 20px 40px;
+      border-radius: 10px;
+    }
+
+    /* STORY */
+    .story {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .story h2 {
+      margin-bottom: 20px;
+      font-size: 32px;
+      color: #38bdf8;
+    }
+
+    .story p {
+      color: #cbd5f5;
+      line-height: 1.6;
+    }
+
+    /* MISSION */
+    .mission {
+      background: #0f172a;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .mission h2 {
+      margin-bottom: 20px;
+      font-size: 30px;
+    }
+
+    .mission p {
+      max-width: 700px;
+      margin: auto;
+      color: #94a3b8;
+    }
+
+    /* STATS */
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      padding: 60px 20px;
+      flex-wrap: wrap;
+    }
+
+    .stat {
+      text-align: center;
+      margin: 20px;
+    }
+
+    .stat h2 {
+      font-size: 40px;
+      color: #22c55e;
+    }
+
+    /* TEAM */
+    .team {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .team h2 {
+      margin-bottom: 40px;
+    }
+
+    .team-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 15px;
+      width: 250px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #94a3b8;
+    }
+
+    /* FOOTER */
+    .footer {
+      text-align: center;
+      padding: 100px;
+      background: #020617;
+      color: #94a3b8;
+      margin-top: 300px;
+    }
+
+
+
+    nav.logo{
+
+  width: 80px;
+  height: 50px;
+}
+
+nav ul li{
+  list-style: none;
+  display: inline-block;
+  margin-left: 40px;
+
+}
+
+
+nav ul li a{
+  text-decoration: none;
+  color: white;
+  font-size: 50px;
+}
+
+.logo{
+  border-radius: 50%;
+}
+
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 30px;
+      }
+
+      .stats {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <nav>
+      <img src="pics/Player one logo.png"  class="logo" style="width: 300px; height: 300px;">
+      <ul>
+        <li><a href="index.html"> Home</a></li>
+        <li><a href="shoes.html"> Shoes</a></li>
+        <li><a href="clothes.html"> Clothes</a></li>
+        <li><a href="gallery.html"> Gallery</a></li>
+        <li><a href="about.html"> About</a></li>
+        <li><a href="contact.html"> Contact</a></li>
+      </ul>
+    </nav>
+  
+</section>
+
+<!-- STORY -->
+<section class="story">
+  <h2>Our Story</h2>
+  <p>
+    Born from the streets, fueled by passion, and driven by the love of football — our brand started with one goal:
+    to bring quality soccer gear to every player, from beginners to professionals. 
+    We understand the game because we live it. Every boot, every jersey, every ball we offer is chosen with purpose.
+  </p>
+</section>
+
+<!-- MISSION -->
+<section class="mission">
+  <h2>Our Mission</h2>
+  <p>
+    To empower every footballer with the best gear, confidence, and style on and off the pitch. 
+    We aim to inspire the next generation of players to dream bigger, play harder, and never back down.
+  </p>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stat">
+    <h2>500+</h2>
+    <p>Products Sold</p>
+  </div>
+
+  <div class="stat">
+    <h2>200+</h2>
+    <p>Happy Players</p>
+  </div>
+
+  <div class="stat">
+    <h2>10+</h2>
+    <p>Top Brands</p>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team">
+  <h2>Meet Our Team</h2>
+
+  <div class="team-container">
+    <div class="card">
+      <img src="pics/cofounder.jpg">
+      <h3>Walter White</h3>
+      <p>Founder</p>
+    </div>
+
+    <div class="card">
+      <img src="pics/speed.jpg">
+      <h3>Ishow Speed</h3>
+      <p>Manager</p>
+    </div>
+
+    <div class="card">
+      <img src="pics/seller.jpg">
+      <h3>Jordan Kendro</h3>
+      <p>Sales Lead</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p>© 2026 PlayerOne Soccer Store.</p>
+</div>
+
+</body>
+</html>
